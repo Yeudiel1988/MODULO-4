@@ -1,0 +1,12 @@
+Entrega del Módulo 4:
+Aplicación de línea de comandos en Python para administrar una biblioteca personal utilizando MongoDB y PyMongo.
+
+El repositorio contiene:
+- código fuente de la aplicación
+- configuración de conexión por variables de entorno
+- archivo requirements.txt
+- ejemplo de documento JSON
+- README con instrucciones de instalación y ejecución
+
+Enlace del repositorio GitHub:
+[AQUÍ PEGAR EL LINK DEL REPOSITORIO]
